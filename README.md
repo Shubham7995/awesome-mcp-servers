@@ -161,6 +161,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/mongodb/47A248" height="14"/> [MongoDB Lens](https://github.com/furey/mongodb-lens) - Full featured MCP Server for MongoDB databases.
 - <img src="https://cdn.simpleicons.org/mysql" height="14"/> [MySQL](https://github.com/designcomputer/mysql_mcp_server) - MySQL database integration with configurable access controls and schema inspection
 - <img src="https://cdn.simpleicons.org/airtable" height="14"/> [Airtable](https://github.com/domdomegg/airtable-mcp-server) - Read and write access to Airtable databases, with schema inspection.
+- <img src="https://cdn.simpleicons.org/airtable" height="14"/> [Airtable (mcp-india)](https://github.com/Shubham7995/mcp-india/tree/main/packages/airtable) - Airtable records, schema discovery, bulk create/update, search, and table summary (12 tools)
 - <img src="https://cdn.simpleicons.org/snowflake" height="14"/> [Snowflake](https://github.com/isaacwasserman/mcp-snowflake-server) - Snowflake database integration with read/write capabilities and insight tracking.
 - <img src="https://jiejue.obs.ap-southeast-1.myhuaweicloud.com/20250209205317622.webp" height="14"/> [DBUtils](https://github.com/donghao1393/mcp-dbutils) - A unified database access service for MCP that seamlessly integrates PostgreSQL and SQLite with a clean abstraction layer.
 - <img src="https://www.pingcap.com/favicon.ico" height="14"/> [TiDB](https://github.com/c4pt0r/mcp-server-tidb) - MCP server implementation for TiDB (serverless) database.
@@ -249,6 +250,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/fathom/9187FF" height="14"/> [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access Fathom Analytics data and reports about your sites
 - <img src="https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg" height="14"/> [Facebook Ads](https://github.com/gomarble-ai/facebook-ads-mcp-server) - MCP server acting as an interface to the Facebook Ads, enabling programmatic access to Facebook Ads data and management features.
 - <img src="https://img.icons8.com/?size=48&id=ui4CTPMMDCFh&format=png" height="14"/> [Google Ads](https://github.com/gomarble-ai/google-ads-mcp-server) - MCP server acting as an interface to the Google Ads, enabling programmatic access to Google Ads data and management features.
+- <img src="https://cdn.simpleicons.org/hubspot/FF7A59" height="14"/> [HubSpot (mcp-india)](https://github.com/Shubham7995/mcp-india/tree/main/packages/hubspot) - HubSpot CRM — contacts, companies, deals, engagements, notes, tasks, and pipeline reports (18 tools)
+- <img src="https://cdn.simpleicons.org/zoho/C8202B" height="14"/> [Zoho CRM (mcp-india)](https://github.com/Shubham7995/mcp-india/tree/main/packages/zoho-crm) - Zoho CRM — contacts, deals, tasks, calls, notes, pipeline summary, and revenue forecast (14 tools)
 <br />
 
 ## 📝 <a name="note-taking"></a>Note Taking
@@ -335,6 +338,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/stripe" height="14"/> [Stripe](https://github.com/stripe/agent-toolkit/tree/main)<sup><sup>⭐</sup></sup> - Allows you to integrate with Stripe APIs
 - <img src="https://pub.pbkrs.com/files/202211/TNosrY77nCxm6rtU/logo-without-title.svg" height="14"/> [LongPort OpenAPI](https://github.com/longportapp/openapi/tree/main/mcp)<sup><sup>⭐</sup></sup> - Provides real-time stock market data, provides AI access analysis and trading capabilities through MCP.
 - <img src="https://zbd.gg/favicon.ico" height="14"/> [ZBD](https://github.com/zebedeeio/zbd-payments-typescript-sdk/tree/main/packages/mcp-server)<sup><sup>⭐</sup></sup> - Interact with ZBD's payment processing APIs for instant global payments with Bitcoin and Lightning Network
+- <img src="https://cdn.simpleicons.org/razorpay/2B84EA" height="14"/> [Razorpay (mcp-india)](https://github.com/Shubham7995/mcp-india/tree/main/packages/razorpay) - Razorpay payment gateway — payments, orders, settlements, subscriptions, invoices, customers, and daily dashboard (18 tools)
+- <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" height="14"/> [GST India (mcp-india)](https://github.com/Shubham7995/mcp-india/tree/main/packages/gst-india) - Indian GST — offline GSTIN validation, tax calculation, HSN/SAC code lookup. Zero config, zero API calls (9 tools)
 
 <br />
 
